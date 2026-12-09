@@ -17,6 +17,9 @@ tools:
   - Google Ads
 ---
 
-1. Analyze my Google Ads campaigns performance and metrics
-2. Generate optimization suggestions based on data analysis
-3. Apply the optimizations that I approve 
+1. Pull the last 30 days for every active Google Ads campaign: cost, conversions, CPA or ROAS, and search impression share lost to budget and to rank
+2. Read the search terms report: list terms that spent money with no conversions as negative keyword candidates, and converting terms that are not keywords yet
+3. List keywords with a Quality Score under 5 and say which part is low: expected CTR, ad relevance or landing page experience
+4. Find campaigns limited by budget that still hit their CPA or ROAS target, and campaigns that spend above target
+5. Check the account's auto-applied recommendations and broad match settings, and list any that changed spend in the period
+6. Give me each suggested change with the numbers behind it and the expected effect. Apply only the ones I approve
