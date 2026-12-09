@@ -17,7 +17,7 @@ We gave Toffu this playbook with one keyword on 9 December 2026: *"Write an SEO 
 | 7 | karooya.com/blog/google-ads-account-audit-checklist-2026-update | ~2,200 | 0 (7 H3 sections) |
 | 8 | tntgrowth.com/blog/google-ads-audit-checklist | ~3,000 | 15 |
 
-- The Reddit result is a free e-commerce Google Sheet with 182 items. Unbounce's page is dated May 2024 in the results and still ranks first.
+- The Reddit result is a free e-commerce Google Sheet with 182 items. Google shows Unbounce's page, ranked first, with the date May 2024.
 - Dedicated checklist pages run about 2,300 to 3,000 words.
 
 ### Keywords (US monthly searches, Google Ads Keyword Planner)
@@ -41,11 +41,11 @@ The target keyword alone is small. The value is the cluster of about 600 searche
 
 - **Primary:** do it yourself. The searcher wants a list to work through, ideally a template.
 - **Secondary:** commercial. "Audit tool", "service" and "free audit" are people who may buy.
-- **SERP features:** an AI Overview, a Reddit result and a result with review stars. A downloadable asset is clearly rewarded.
+- **SERP features:** an AI Overview, a Reddit result and a result with review stars. A free downloadable sheet (the Reddit post) ranks second.
 
 ### Word count target
 
-**3,000 to 3,500 words.** That beats the typical checklist without padding to 6,000. Make it scannable: a table or checklist per section.
+**3,000 to 3,500 words.** That is more than the typical checklist page without padding to 6,000. Make it scannable: a table or checklist per section.
 
 ### Required sections (H2s)
 
@@ -74,7 +74,7 @@ The target keyword alone is small. The value is the cluster of about 600 searche
 
 1. **Order by money at stake, not by the account menu.** Put a severity score on every check.
 2. **Make it current.** The first result is dated May 2024. Cover PMax, AI Max, auto-applied recommendations and GA4, with a visible update date.
-3. **Ship a free template with no opt-in.** The Reddit sheet ranks second because it is a free sheet. It covers e-commerce only, and commenters ask for a lead-gen version. Offer both, plus a one-page client summary.
+3. **Ship a free template with no opt-in.** The second result is a free sheet. It covers e-commerce only, and commenters ask for a lead-gen version. Offer both, plus a one-page client summary.
 4. **Add what to do with the findings:** a sample audit report and a prioritization matrix. That answers "google ads audit report".
 5. **Add a "run it in minutes" section:** which checks a script or an AI agent can do for you.
 
