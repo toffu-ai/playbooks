@@ -35,7 +35,7 @@ We gave Toffu this playbook with one keyword on 9 December 2026: *"Write an SEO 
 | google ads audit tool | 20 |
 | paid search audit | 20 |
 
-The target keyword alone is small. The value is the cluster of about 600 searches a month and the buyers in it: top-of-page bids run from about $6 to $76. Aim to rank for "google ads audit" and "ppc audit" too.
+The target keyword alone is small. The value is the cluster of about 600 searches a month (Keyword Planner gives "ppc audit" and "pay per click audit" one shared number, so it counts once) and the buyers in it: top-of-page bids run from about $6 to $76. Aim to rank for "google ads audit" and "ppc audit" too.
 
 ### Search intent
 
