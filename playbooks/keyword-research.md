@@ -7,8 +7,9 @@ tags:
   - keywords
   - research
 author:
-  name: Alex Kim
-  pic_url: https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face
+  name: Toffu
+  pic_url: /toffu-logo.png
+  profile_url: https://toffu.ai
 tools:
   - Google Search Console
   - Google Analytics
