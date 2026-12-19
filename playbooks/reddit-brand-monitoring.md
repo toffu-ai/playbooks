@@ -1,7 +1,7 @@
 ---
 id: reddit-brand-monitoring
 title: Reddit Brand Mention Monitor
-description: "Catch every Reddit mention of your brand, products and competitors from the last 72 hours, classified by sentiment, with the angry ones flagged first."
+description: "Catch the Reddit posts that mention your brand, products or competitors in the last 72 hours, classified by sentiment, with the angry ones flagged first."
 tags:
   - reddit
   - social media
@@ -19,4 +19,4 @@ tools:
 2. Filter by recency (last 72 hours) and sort by engagement
 3. Classify each mention as positive, negative, or neutral
 4. Flag high-engagement negative mentions for urgent response
-5. Send a summary report to Slack with direct links to each thread
+5. Send a summary report to Slack with direct links to each thread. The search reads post titles and text, not comments, so a mention inside a comment is not caught
