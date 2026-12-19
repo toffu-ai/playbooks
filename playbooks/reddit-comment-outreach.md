@@ -16,5 +16,5 @@ tools:
 
 1. Search for recent Reddit posts where your product or service is directly relevant
 2. Filter for threads with active discussion (10+ comments) from the past 48 hours
-3. Draft a helpful, non-promotional reply for each thread based on thread context
-4. Review drafts and post to the selected threads
+3. Draft a helpful, non-promotional reply for each thread based on the post's title and text. Open the thread and read the top comments before you post, because Toffu does not read them
+4. Review the drafts, then post the replies, either yourself or through Toffu once your Reddit account is connected

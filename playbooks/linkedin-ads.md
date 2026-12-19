@@ -1,7 +1,7 @@
 ---
 id: linkedin-ads
 title: LinkedIn Ads
-description: "Find your top competitors, pull their best performing ads from the LinkedIn Ad Library, and generate your own campaign built on what already works."
+description: "Find your top competitors, pull the ads they run now from the LinkedIn Ad Library, and write your own campaign from what you learn."
 tags:
   - linkedin
   - advertising
@@ -17,6 +17,6 @@ tools:
 Follow these steps to create effective LinkedIn ads:
 
 1. Find top competitors
-2. Use LinkedIn Ad Library to get inspiration from their top performing ads
+2. Pull the ads they run now from the LinkedIn Ad Library and note their hooks, offers and formats. The Ad Library shows no clicks or results, so it tells you what they run, not what works
 3. Generate ads based on your research
 4. Put the ads in a Google Sheet

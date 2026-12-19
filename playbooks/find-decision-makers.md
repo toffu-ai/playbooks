@@ -15,14 +15,10 @@ tools:
   - LinkedIn
   - Email Finder
   - Google Search
-  - Gmail
 ---
-1. Ask me for my current ICP (industry, title, company size, location)
-2. Search for companies that fit my ICP
-3. Identify 10 decision makers that are my ICP
-
-For each person you find:
-1. Find their work email addresses
-2. Visit their LinkedIn profile and search on Google for relevant information that can be used to personalize the outreach
-3. Create personalized email draft in Gmail 
-
+1. Ask me for my ICP: industry, job title, company size and location
+2. Search for companies that fit the ICP
+3. Find 10 decision makers at those companies who hold the job title I gave
+4. Find each person's work email address
+5. Read each person's public LinkedIn profile and search Google for recent posts, news or talks that can personalize the message
+6. Draft a personalized email for each person in the chat, ready to copy into Gmail. Toffu writes the drafts; you send them
