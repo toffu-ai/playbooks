@@ -21,7 +21,7 @@ tools:
 When performance drops, automatically investigate what changed and identify the likely cause.
 
 1. Ask me which metric dropped (CPA up, ROAS down, conversions dropped, CTR fell) and the approximate date it started
-2. Pull all Change Events from Google Ads for the 3 days before the performance shift
+2. Pull all Change Events from Google Ads for the 3 days before the performance shift. Google Ads keeps this detail for 30 days, so for an older drop the old and new values and who made each change are not available
 3. For each change, pull the before/after values and identify high-impact modifications:
    - Bid strategy switches (e.g., manual CPC to maximize conversions)
    - Budget cuts or reallocations

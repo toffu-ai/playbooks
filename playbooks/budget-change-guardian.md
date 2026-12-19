@@ -17,7 +17,7 @@ tools:
   - Slack
 ---
 
-Monitor all budget changes across my Google Ads account and alert me when anything unexpected happens.
+Monitor all budget changes across my Google Ads account and alert me when anything unexpected happens. First, ask me for the users who may change budgets and my monthly budget target.
 
 1. Check my Google Ads change history for any budget changes in the last 24 hours
 2. For each budget change, extract:
