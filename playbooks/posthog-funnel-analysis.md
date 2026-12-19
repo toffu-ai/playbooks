@@ -15,8 +15,9 @@ tools:
   - Google Sheets
 ---
 
-1. List available event types and identify the steps in your signup or onboarding funnel
-2. Pull funnel conversion rates for each step over the past 30 days
-3. Rank steps by drop-off rate to find the biggest leaks
-4. Break down the worst-performing step by user properties (source, plan, device)
-5. Summarize findings and top hypotheses for improving conversion
+1. Connect PostHog through its MCP server (AI Settings, then MCP Servers) if it is not connected yet
+2. List available event types and identify the steps in your signup or onboarding funnel
+3. Pull funnel conversion rates for each step over the past 30 days
+4. Rank steps by drop-off rate to find the biggest leaks
+5. Break down the worst-performing step by user properties (source, plan, device)
+6. Summarize findings and top hypotheses for improving conversion

@@ -17,7 +17,6 @@ tools:
   - Google Keyword Planner
   - Ahrefs
   - Browser
-  - Humanizer
 ---
 I want to write a blog post that compares between two products.
 
@@ -36,6 +35,6 @@ Once I approve the outline, write the content with these guidelines:
 5. Include notable quotes and hyperlink the sources as blockquotes.
 6. Do not make up people or companies, only use real world examples, people, and companies. 
 
-Once I approve the blog post, humanize the content by using the humanizer tool.
+Once I approve the blog post, give it a last edit: vary the sentence length, cut filler words, and keep every quote, number and link exactly as it is.
 
 Provide me with the blog post in markdown.

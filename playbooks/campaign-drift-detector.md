@@ -31,6 +31,7 @@ Detect when campaigns have drifted from their intended setup due to accumulated 
 4. Use the Change Event log to trace when and who caused each drift:
    - When was the setting changed from the standard?
    - Was it a human, a script, or Google auto-apply?
+   - Google Ads keeps this log for 30 days only, so for an older change the report shows the drift but not who made it
 5. Build a drift report in Google Sheets:
    - Campaign name, drifted setting, expected value, current value
    - Who changed it and when
