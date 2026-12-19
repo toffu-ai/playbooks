@@ -12,8 +12,8 @@ author:
   pic_url: /toffu-logo.png
   profile_url: https://toffu.ai
 tools:
-  - Shopify
   - WordPress
+  - Webflow
   - Google Search Console
 ---
 
@@ -21,4 +21,4 @@ tools:
 2. Research top-ranking pages and pull key points to cover
 3. Write a full blog post: H1, intro, 4-6 sections with H2s, conclusion, meta description
 4. Optimize for the target keyword: title tag, headers, internal links
-5. Publish directly to your CMS (Shopify, WordPress, Ghost, or Webflow)
+5. Publish directly to WordPress or Webflow. For other CMSs, such as Shopify or Ghost, Toffu gives you the finished post to paste in

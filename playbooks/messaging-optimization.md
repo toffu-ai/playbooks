@@ -31,5 +31,5 @@ tools:
 8. Create urgency messaging that aligns with seasonal trends visible in Google Analytics data
 9. Develop social proof messaging by researching customer reviews and case studies via Google Search
 10. Test different messaging variations by tracking performance in Google Analytics
-11. Use Google Analytics behavior flow to identify where users drop off and optimize messaging accordingly
+11. Compare engagement rate and key event rate by landing page in Google Analytics to find the pages where visitors leave, and rewrite their messaging first
 12. Create messaging frameworks in Google Sheets for different customer segments and traffic sources 
