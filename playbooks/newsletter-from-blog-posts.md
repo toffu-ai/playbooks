@@ -1,7 +1,7 @@
 ---
 id: newsletter-from-blog-posts
 title: Newsletter from Recent Blog Posts
-description: "Turn every blog post published since the last send into a finished newsletter: themed intro, a teaser per post, and your HTML template filled in."
+description: "Turn every blog post published since your last send into a finished newsletter: themed intro, a teaser per post, and your HTML template filled in, ready to paste into Mailchimp or any email tool."
 tags:
   - content
   - email
@@ -12,11 +12,11 @@ author:
   pic_url: /toffu-logo.png
   profile_url: https://toffu.ai
 tools:
-  - Mailchimp
+  - Browser
 ---
 
-1. Fetch the most recent blog posts published since the last newsletter
+1. Read your blog or its RSS feed and list the posts published since your last send date (tell Toffu the date)
 2. Write a short intro paragraph summarizing the theme of this edition
-3. Generate a 2-3 sentence teaser and link for each post
-4. Draft the full newsletter in HTML using your brand template
-5. Create and send the campaign via Mailchimp to your subscriber list
+3. Write a 2-3 sentence teaser and the link for each post
+4. Fill in your HTML template with the intro and teasers (paste your template, or Toffu uses a simple one)
+5. Get the finished HTML in the chat, ready to paste into a Mailchimp code block or the code editor of your email tool (Mailchimp needs its *|UNSUB|* tag in the footer). Toffu writes the newsletter; you send the campaign
